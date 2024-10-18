@@ -17,10 +17,10 @@ lambda_http = { version = "0.13.0", features = ["apigw_http"] }
 lambda_runtime = "0.13.0"
 lazy_static = "1.5.0"
 log = "0.4.22"
-openssl = { version = "0.10.66", features = ["vendored"] }
+openssl = { version = "0.10.68", features = ["vendored"] }
 rocket = { version = "0.5.1", features = ["json"] }
-serde = { version = "1.0.209", features = ["derive"] }
-sqlx = { version = "0.8.1", features = ["postgres", "uuid", "runtime-tokio-rustls"] }
-thiserror = "1.0.63"
+serde = { version = "1.0.210", features = ["derive"] }
+sqlx = { version = "0.8.2", features = ["postgres", "uuid", "runtime-tokio-rustls"] }
+thiserror = "1.0.64"
 tokio = { version = "1.40.0", features = ["full"] }
-uuid = { version = "1.10.0", features = ["v4"] }
+uuid = { version = "1.11.0", features = ["v4"] }
