@@ -17,7 +17,7 @@ lambda_http = { version = "0.14.0", features = ["apigw_http"] }
 lambda_runtime = "0.13.0"
 lazy_static = "1.5.0"
 log = "0.4.25"
-openssl = { version = "0.10.70", features = ["vendored"] }
+openssl = { version = "0.10.71", features = ["vendored"] }
 rocket = { version = "0.5.1", features = ["json"] }
 serde = { version = "1.0.217", features = ["derive"] }
 sqlx = { version = "0.8.3", features = ["postgres", "uuid", "runtime-tokio-rustls"] }
