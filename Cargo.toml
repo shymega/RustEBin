@@ -19,8 +19,8 @@ lazy_static = "1.5.0"
 log = "0.4.26"
 openssl = { version = "0.10.71", features = ["vendored"] }
 rocket = { version = "0.5.1", features = ["json"] }
-serde = { version = "1.0.218", features = ["derive"] }
+serde = { version = "1.0.219", features = ["derive"] }
 sqlx = { version = "0.8.3", features = ["postgres", "uuid", "runtime-tokio-rustls"] }
 thiserror = "2.0.12"
-tokio = { version = "1.43.0", features = ["full"] }
+tokio = { version = "1.44.0", features = ["full"] }
 uuid = { version = "1.15.1", features = ["v4"] }
