@@ -16,7 +16,7 @@ env_logger = "0.11.6"
 lambda_http = { version = "1.0.1", features = ["apigw_http"] }
 lambda_runtime = "1.0.1"
 lazy_static = "1.5.0"
-log = "0.4.28"
+log = "0.4.29"
 openssl = { version = "0.10.75", features = ["vendored"] }
 rocket = { version = "0.5.1", features = ["json"] }
 serde = { version = "1.0.228", features = ["derive"] }
