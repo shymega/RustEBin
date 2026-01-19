@@ -11,7 +11,7 @@ aws-config = "1.1.9"
 aws-sdk-rds = "1.25.0"
 aws-sdk-s3 = "1.21.0"
 aws_lambda_events = { version = "1.0.3", default-features = false, features = ["apigw", "s3"] }
-chrono = { version = "0.4.42", features = ["serde"] }
+chrono = { version = "0.4.43", features = ["serde"] }
 env_logger = "0.11.6"
 lambda_http = { version = "1.0.2", features = ["apigw_http"] }
 lambda_runtime = "1.0.2"
@@ -21,6 +21,6 @@ openssl = { version = "0.10.75", features = ["vendored"] }
 rocket = { version = "0.5.1", features = ["json"] }
 serde = { version = "1.0.228", features = ["derive"] }
 sqlx = { version = "0.8.6", features = ["postgres", "uuid", "runtime-tokio-rustls"] }
-thiserror = "2.0.17"
+thiserror = "2.0.18"
 tokio = { version = "1.49.0", features = ["full"] }
 uuid = { version = "1.16.0", features = ["v4"] }
